@@ -1,0 +1,11 @@
+name,title,company,linkedin,location,recent_publications,pubmed_keywords
+Dr. Alice Verma,Director of Toxicology,NeuroPharm Inc,https://example.com/alice,Boston,2,"Drug-Induced Liver Injury;3D cell culture"
+Dr. Brian Lee,Head of Safety Assessment,BiotechWorks,https://example.com/brian,Cambridge,1,"Hepatic spheroids"
+Dr. Carol Singh,Senior Scientist Preclinical,MedCell Ltd,https://example.com/carol,Basel,0,""
+Dr. Daniel Rao,Investigative Toxicology Lead,LiverTech,https://example.com/daniel,Boston,3,"Drug-Induced Liver Injury"
+Dr. Emma Patel,VP Preclinical,OncoBio,https://example.com/emma,Bay Area,1,"Organ-on-chip"
+Dr. Farhan Khan,Scientist,SmallStart Labs,https://example.com/farhan,Remote (Texas),0,""
+Dr. Grace Chen,Principal Investigator,BioInnovate,https://example.com/grace,Golden Triangle,2,"Investigative Toxicology"
+Dr. Harish Menon,Director Safety,SafePharm,https://example.com/harish,Cambridge,1,"Drug-Induced Liver Injury"
+Dr. Isha Roy,Head of Preclinical,RxSolutions,https://example.com/isha,Boston,0,""
+Dr. John Mathew,Research Scientist,TrialLabs,https://example.com/john,Basel,1,"Hepatic spheroids"
